@@ -1,0 +1,47 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAppHotel.Sobre"
+             Title="Sobre">
+
+    <ScrollView>
+
+        <VerticalStackLayout
+            Padding="30"
+            Spacing="20">
+
+            <Image
+                Source="dotnet_bot.png"
+                HeightRequest="150"
+                HorizontalOptions="Center"/>
+
+            <Label
+                Text="Tela Sobre"
+                FontSize="32"
+                FontAttributes="Bold"
+                HorizontalOptions="Center"/>
+
+            <Label
+                Text="Desenvolvedor: Igor Batista"
+                FontSize="22"/>
+
+            <Label
+                Text="Curso Técnico em Desenvolvimento de Sistemas"
+                FontSize="18"/>
+
+            <Label
+                Text="ETEC"
+                FontSize="18"/>
+
+            <Label
+                Text="Ano de Desenvolvimento: 2026"
+                FontSize="18"/>
+
+            <Label
+                Text=".NET MAUI - Agenda 13"
+                FontSize="18"/>
+
+        </VerticalStackLayout>
+
+    </ScrollView>
+
+</ContentPage>
